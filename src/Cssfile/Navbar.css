@@ -1,0 +1,50 @@
+nav{
+    background-color: #2196f3;
+    padding: 10px;
+    height: 5vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+}
+
+.status_container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    width: 40vw;
+    /* border: 1px solid red; */
+}
+
+.input_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 25vw;
+    height: 35px;
+    border-radius: 14px;
+}
+.input_container input{
+    padding: 7px;
+    width:90%;
+    height: 100%;
+    border: none;
+    border-radius: 15px;
+    background-color:white;
+}
+
+.Add_container{
+    width: 20vw;
+    display: flex;
+    justify-content: center;
+}
+
+.Add_container button{
+    padding: 7px;
+    width:30%;
+    border: none;
+    border-radius: 7px;
+    background-color:beige ;
+}
