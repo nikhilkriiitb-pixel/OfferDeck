@@ -59,8 +59,12 @@ const ApplicationProvider = ({ children }) => {
         setApplication((prev) => [obj, ...prev])
     }
 
+    function DeleteApplication(id){
+        setApplication((prev) => prev.filter((item) => item.id !== id));
+    }
+
     return (
-        <ApplicationContext.Provider value={{ application, updateStatus ,addApplication }}>
+        <ApplicationContext.Provider value={{ application, updateStatus ,addApplication,DeleteApplication }}>
             {children}
         </ApplicationContext.Provider>
     );

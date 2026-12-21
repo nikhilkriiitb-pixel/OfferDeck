@@ -12,10 +12,20 @@ nav{
 .status_container{
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    /* justify-content: space-between; */
+    gap: 26px;
     padding: 5px;
     width: 40vw;
     /* border: 1px solid red; */
+}
+
+.status_container button{
+  background: #061c30;
+  color: #F0F7FF;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
 }
 
 .input_container{

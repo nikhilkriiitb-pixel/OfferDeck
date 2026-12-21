@@ -1,12 +1,13 @@
 import React from 'react'
 import '../Cssfile/LoginDashboard.css'
-import { MORE_APPLICATIONS } from '../utils/Data'
-
 import { useApplication } from '../Context/ApplicationProvider'
+import { useNavigate } from 'react-router-dom'
+
 
 const Interview = () => {
 
-  const {application,updateStatus} = useApplication()
+  const navigate = useNavigate();
+  const {application,DeleteApplication,updateStatus} = useApplication()
 
   const FilteredApplication = application.filter((application) => application.status === "Interview")
 
@@ -37,7 +38,22 @@ const Interview = () => {
               <option value="Offer">Offer</option>
               <option value="Rejected">Rejected</option>
             </select>
-            <a href="/applications/app-101">Details</a>
+
+            <a
+              href={`/DetailModal/${application.id}`}
+              onClick={(e) => {
+                e.preventDefault()
+                e.stopPropagation()
+                navigate(`/DetailModal/${application.id}`)
+              }}
+            >
+              Details
+            </a>
+
+
+             <button
+            onClick={(e)=>{e.stopPropagation();DeleteApplication(application.id)}}
+            >Delete</button>
           </div>
 
 

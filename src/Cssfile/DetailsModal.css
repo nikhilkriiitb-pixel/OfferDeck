@@ -1,0 +1,88 @@
+.modal_backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(22, 38, 53, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.modal_card {
+  width: 100%;
+  max-width: 480px;
+  background: #9BC4F2;
+  border-radius: 16px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+
+.modal_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.modal_header h2 {
+  margin: 0;
+  color: #162635;
+}
+
+.modal_role {
+  margin: 4px 0 0;
+  color: #2B4257;
+}
+
+.modal_badge {
+  background: #F0F7FF;
+  color: #2B4257;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.modal_body {
+  background: #DCEBFC;
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal_body p {
+  margin: 0;
+  color: #162635;
+}
+
+.modal_footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal_close_btn,
+.modal_delete_btn {
+  border: none;
+  border-radius: 999px;
+  padding: 7px 16px;
+  cursor: pointer;
+}
+
+.modal_close_btn {
+  background: #F0F7FF;
+  color: #2B4257;
+  font-weight: 600;
+}
+
+.modal_delete_btn {
+  background: #2B4257;
+  color: #F0F7FF;
+}
